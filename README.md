@@ -21,30 +21,36 @@ Put the add-on JAR, Customizable Player Models, and Female Gender Mod in your cl
 | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 0.6.28a | 5.0.0 or 5.1.0 |
 | 26.4 | [0.6.28b](https://modrinth.com/plugin/custom-player-models/version/ox900qeK) | [5.1.0](https://modrinth.com/mod/female-gender/version/VZPr7xQE) |
 
-### Fabric on Minecraft 1.21.x
+### Fabric on Minecraft 1.20 and 1.21
 
-These versions use separate add-on JARs. Use Java 21 and the matching dependencies below.
+Use Java 17 on 1.20 and 1.20.1, and Java 21 on 1.21 and later 1.21.x versions. The 1.20 pair shares one add-on JAR, as does 1.21 with 1.21.1. The other versions below use separate JARs.
 
 | Minecraft Java | CPM | Female Gender Mod | Fabric API |
 | --- | --- | --- | --- |
+| 1.20 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/NtsrhQer) | [3.0.1](https://modrinth.com/mod/female-gender/version/nYZ0oktX) | 0.83.0+1.20 |
+| 1.20.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/NtsrhQer) | [3.0.1](https://modrinth.com/mod/female-gender/version/nYZ0oktX) | 0.92.13+1.20.1 |
+| 1.21 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/GYTnib08) | [3.2.1](https://modrinth.com/mod/female-gender/version/kJmjQvAS) | 0.102.0+1.21 |
+| 1.21.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/GYTnib08) | [3.2.1](https://modrinth.com/mod/female-gender/version/kJmjQvAS) | 0.116.12+1.21.1 |
 | 1.21.4 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/YlZgs8ck) | [4.3.3](https://modrinth.com/mod/female-gender/version/T31mEfNe) | 0.119.4+1.21.4 |
 | 1.21.7 | [0.6.27a](https://modrinth.com/plugin/custom-player-models/version/E0T7n0xA) | [4.3.4](https://modrinth.com/mod/female-gender/version/Z3yx6MPE) | 0.129.0+1.21.7 |
 | 1.21.11 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/XDLYtg3Y) | [5.0.0 Beta 3](https://modrinth.com/mod/female-gender/version/W7WJBV1r) | 0.141.7+1.21.11 |
 
-Female Gender Mod does not have an official NeoForge build for these three Minecraft versions.
+Female Gender Mod does not have an official NeoForge build for Minecraft 1.21.4, 1.21.7, or 1.21.11.
 
 ### NeoForge
 
 | Minecraft Java | CPM | Female Gender Mod |
 | --- | --- | --- |
+| 1.21, 1.21.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/MgXxTnW7) | [3.2.2](https://modrinth.com/mod/female-gender/version/kKffHCGl) |
 | 26.1.2 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/58bhJ7uw) | [5.1.0](https://modrinth.com/mod/female-gender/version/Nar4HZJg) |
 | 26.2 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/22aKPaX8) | [5.1.0](https://modrinth.com/mod/female-gender/version/WgF0CcA8) |
 | 26.3 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/HGI6FzDH) | [5.1.0](https://modrinth.com/mod/female-gender/version/vmBwjs72) |
 | 26.4 | [0.6.28b](https://modrinth.com/plugin/custom-player-models/version/XcwWaV93) | [5.1.0](https://modrinth.com/mod/female-gender/version/wAzDE891) |
 
-For Minecraft 26.1 and 26.1.1, use Fabric. Female Gender Mod's NeoForge JAR requires at least Minecraft 26.1.2.
+For Minecraft 26.1 and 26.1.1, use Fabric. Female Gender Mod's NeoForge JAR for the 26.x series requires at least Minecraft 26.1.2.
 
+On NeoForge 1.21 and 1.21.1, both versions use the same add-on JAR and Java 21.
 
 ## Build from source
 
-Use `python build.py` with JDK 25 for Minecraft 26.x, or `python legacy/build.py 1.21.4` with JDK 21 for the older Fabric builds. Replace `1.21.4` with `1.21.7` or `1.21.11` as needed. The JARs go in `build/libs`.
+Use `python build.py` with JDK 25 for Minecraft 26.x. For older builds, use `python legacy/build.py <target>` with JDK 21 or newer. Choose `1.20-fabric`, `1.21-fabric`, `1.21-neoforge`, `1.21.4`, `1.21.7`, or `1.21.11`. The JARs go in `build/libs`.
