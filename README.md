@@ -1,6 +1,6 @@
 # CPM Female Gender Mod Compat
 
-This client-side add-on for Fabric and NeoForge fixes stretched or misplaced chest textures when you use [Female Gender Mod](https://modrinth.com/mod/female-gender) with [Customizable Player Models](https://modrinth.com/plugin/custom-player-models) (CPM). It keeps your custom model active and lets Female Gender Mod read the right pixels from its texture.
+This client-side add-on for Fabric, Forge, and NeoForge fixes stretched or misplaced chest textures when you use [Female Gender Mod](https://modrinth.com/mod/female-gender) with [Customizable Player Models](https://modrinth.com/plugin/custom-player-models) (CPM). It keeps your custom model active and lets Female Gender Mod read the right pixels from its texture.
 
 ![CPM Female Gender Mod Compat in action](docs/demo.gif)
 
@@ -37,6 +37,16 @@ Use Java 17 on 1.20 and 1.20.1, and Java 21 on 1.21 and later 1.21.x versions. T
 
 Female Gender Mod does not have an official NeoForge build for Minecraft 1.21.4, 1.21.7, or 1.21.11.
 
+### Forge on Minecraft 1.20 and 1.20.1
+
+Use the same add-on JAR for both versions, with Java 17. Fabric API is not needed.
+
+| Minecraft Java | CPM | Female Gender Mod |
+| --- | --- | --- |
+| 1.20, 1.20.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/2TmXwX5W) | [Forge 3.1 file](https://modrinth.com/mod/female-gender/version/R1d8TWqL) |
+
+Female Gender Mod's download is listed for 1.20.1. The same file was also tested on 1.20 with this add-on.
+
 ### NeoForge
 
 | Minecraft Java | CPM | Female Gender Mod |
@@ -53,4 +63,4 @@ On NeoForge 1.21 and 1.21.1, both versions use the same add-on JAR and Java 21.
 
 ## Build from source
 
-Use `python build.py` with JDK 25 for Minecraft 26.x. For older builds, use `python legacy/build.py <target>` with JDK 21 or newer. Choose `1.20-fabric`, `1.21-fabric`, `1.21-neoforge`, `1.21.4`, `1.21.7`, or `1.21.11`. The JARs go in `build/libs`.
+Use `python build.py` with JDK 25 for Minecraft 26.x. For older builds, use `python legacy/build.py <target>` with JDK 21 or newer. Choose `1.20-fabric`, `1.21-fabric`, `1.21-neoforge`, `1.21.4`, `1.21.7`, or `1.21.11`. For classic Forge, use `python legacy/forge120/build.py`. The JARs go in `build/libs`.
