@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "fgm_cpm_compat",
+  "version": "0.1.1",
+  "name": "CPM Female Gender Mod Compat",
+  "description": "Keeps Female Gender Mod texture coordinates in pixel space on CPM skins.",
+  "authors": [
+    "rolano"
+  ],
+  "environment": "client",
+  "mixins": [
+    "fgm_cpm_compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": [
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4"
+    ],
+    "java": ">=25",
+    "female_gender_mod": ">=5.0.0 <=5.1.0",
+    "cpm": [
+      "0.6.28a",
+      "0.6.28b"
+    ]
+  },
+  "icon": "assets/fgm_cpm_compat/icon.png"
+}
