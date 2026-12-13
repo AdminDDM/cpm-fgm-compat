@@ -100,8 +100,12 @@ def main():
 
     resources = ROOT / "src/main/resources"
     metadata = json.loads((resources / "fabric.mod.json").read_bytes())
-    output = OUTPUT / "libs" / f'cpm-female-gender-mod-compat-{metadata["version"]}-mc26.1-26.4.jar'
-    output.parent.mkdir(parents=True, exist_ok=True)
+    neo_resources = ROOT / "src/neoforge/resources"
+    neo_metadata = neo_resources / "META-INF/neoforge.mods.toml"
+    if f'version="{metadata["version"]}"' not in neo_metadata.read_text(encoding="UTF-8"):
+        raise ValueError("Fabric and NeoForge versions must match")
+    output = OUTPUT / "libs"
+    output.mkdir(parents=True, exist_ok=True)
 
     def put(archive, name, data):
         info = ZipInfo(name)
@@ -109,14 +113,19 @@ def main():
         info.external_attr = 0o100644 << 16
         archive.writestr(info, data)
 
-    with ZipFile(output, "w") as archive:
-        put(archive, "META-INF/MANIFEST.MF", b"Manifest-Version: 1.0\r\n\r\n")
-        for directory in (classes, resources):
-            for file in sorted(directory.rglob("*")):
-                if file.is_file():
-                    put(archive, file.relative_to(directory).as_posix(), file.read_bytes())
-        put(archive, "LICENSE", (ROOT / "LICENSE").read_bytes())
-    print(output.relative_to(ROOT))
+    for loader, versions in (("fabric", "26.1-26.4"), ("neoforge", "26.1.2-26.4")):
+        jar = output / f'cpm-female-gender-mod-compat-{metadata["version"]}-mc{versions}-{loader}.jar'
+        with ZipFile(jar, "w") as archive:
+            put(archive, "META-INF/MANIFEST.MF", b"Manifest-Version: 1.0\r\n\r\n")
+            for directory in (classes, resources):
+                for file in sorted(directory.rglob("*")):
+                    name = file.relative_to(directory).as_posix()
+                    if file.is_file() and (loader == "fabric" or name != "fabric.mod.json"):
+                        put(archive, name, file.read_bytes())
+            if loader == "neoforge":
+                put(archive, "META-INF/neoforge.mods.toml", neo_metadata.read_bytes())
+            put(archive, "LICENSE", (ROOT / "LICENSE").read_bytes())
+        print(jar.relative_to(ROOT))
 
 
 if __name__ == "__main__":

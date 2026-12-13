@@ -1,13 +1,12 @@
 package rolano.fgmcpm.client;
 
-import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.SharedConstants;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.resources.Identifier;
 
 public final class TextureSize {
-    private static final boolean MODERN = FabricLoader.getInstance().getModContainer("minecraft")
-            .orElseThrow().getMetadata().getVersion().getFriendlyString().equals("26.4");
+    private static final boolean MODERN = SharedConstants.getCurrentVersion().name().equals("26.4");
 
     private TextureSize() {}
 

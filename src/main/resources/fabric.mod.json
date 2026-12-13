@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fgm_cpm_compat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "name": "CPM Female Gender Mod Compat",
   "description": "Keeps Female Gender Mod texture coordinates in pixel space on CPM skins.",
   "authors": [
@@ -28,5 +28,8 @@
       "0.6.28b"
     ]
   },
-  "icon": "assets/fgm_cpm_compat/icon.png"
+  "icon": "assets/fgm_cpm_compat/icon.png",
+  "contact": {
+    "sources": "https://github.com/AdminDDM/cpm-fgm-compat"
+  }
 }
