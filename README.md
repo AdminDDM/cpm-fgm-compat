@@ -43,9 +43,9 @@ Use the same add-on JAR for both versions, with Java 17. Fabric API is not neede
 
 | Minecraft Java | CPM | Female Gender Mod |
 | --- | --- | --- |
-| 1.20, 1.20.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/2TmXwX5W) | [Forge 3.1 file](https://modrinth.com/mod/female-gender/version/R1d8TWqL) |
+| 1.20, 1.20.1 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/2TmXwX5W) | [Forge 3.1 file](https://www.curseforge.com/minecraft/mc-mods/female-gender-neoforge/files/4896743) |
 
-Female Gender Mod's download is listed for 1.20.1. The same file was also tested on 1.20 with this add-on.
+Female Gender Mod's download is listed for 1.20.1. Use that same file on 1.20. It was tested with Forge **46.0.14** on Minecraft 1.20 and Forge **47.4.28** on 1.20.1.
 
 ### NeoForge
 
@@ -60,6 +60,18 @@ Female Gender Mod's download is listed for 1.20.1. The same file was also tested
 For Minecraft 26.1 and 26.1.1, use Fabric. Female Gender Mod's NeoForge JAR for the 26.x series requires at least Minecraft 26.1.2.
 
 On NeoForge 1.21 and 1.21.1, both versions use the same add-on JAR and Java 21.
+
+## Tested in-game
+
+Version 0.1.2 was tested in local worlds with CPM textures at **128×128**, **128×256**, and **256×128** on these setups:
+
+| Loader | Minecraft Java |
+| --- | --- |
+| Fabric | 1.20, 1.20.1, 1.21, 1.21.1, 1.21.4, 1.21.7, 1.21.11, 26.1.2, 26.4 |
+| Forge | 1.20, 1.20.1 |
+| NeoForge | 1.21, 1.21.1, 26.1.2, 26.2, 26.3, 26.4 |
+
+On the older Fabric versions listed above and on Forge 1.20.1, the same test model was also checked without the add-on to reproduce the texture issue.
 
 ## Build from source
 
