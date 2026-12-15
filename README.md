@@ -1,3 +1,5 @@
+<img align="right" src="src/main/resources/assets/fgm_cpm_compat/icon.png" width="64" alt="CPM Female Gender Mod Compat mod icon">
+
 # CPM Female Gender Mod Compat
 
 This client-side add-on for Fabric, Forge, and NeoForge fixes stretched or misplaced chest textures when you use [Female Gender Mod](https://modrinth.com/mod/female-gender) with [Customizable Player Models](https://modrinth.com/plugin/custom-player-models) (CPM). It keeps your custom model active and lets Female Gender Mod read the right pixels from its texture.
