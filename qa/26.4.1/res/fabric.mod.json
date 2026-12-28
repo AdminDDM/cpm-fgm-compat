@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"fgmcpm_qa","version":"1.0.0","name":"FGM CPM Compat Test Harness","environment":"client","mixins":["fgmcpm_qa.mixins.json"],"depends":{"fgm_cpm_compat":"*","minecraft":"26.4.1"}}

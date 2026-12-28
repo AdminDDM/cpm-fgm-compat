@@ -1,0 +1,9 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="fgmcpm_qa"
+version="1.0.0"
+displayName="FGM CPM Compat Test Harness"
+[[mixins]]
+config="fgmcpm_qa.mixins.json"

@@ -22,6 +22,7 @@ Put the add-on JAR, Customizable Player Models, and Female Gender Mod in your cl
 | --- | --- | --- |
 | 26.1, 26.1.1, 26.1.2, 26.2, 26.3 | 0.6.28a | 5.0.0 or 5.1.0 |
 | 26.4 | [0.6.28b](https://modrinth.com/plugin/custom-player-models/version/ox900qeK) | [5.1.0](https://modrinth.com/mod/female-gender/version/VZPr7xQE) |
+| 26.4.1 | [0.6.28c](https://modrinth.com/plugin/custom-player-models/version/xJjSbwkN) | [5.1.1](https://modrinth.com/mod/female-gender/version/oaEcS7Po) |
 
 ### Fabric on Minecraft 1.20 and 1.21
 
@@ -58,12 +59,15 @@ Female Gender Mod's download is listed for 1.20.1. Use that same file on 1.20. I
 | 26.2 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/22aKPaX8) | [5.1.0](https://modrinth.com/mod/female-gender/version/WgF0CcA8) |
 | 26.3 | [0.6.28a](https://modrinth.com/plugin/custom-player-models/version/HGI6FzDH) | [5.1.0](https://modrinth.com/mod/female-gender/version/vmBwjs72) |
 | 26.4 | [0.6.28b](https://modrinth.com/plugin/custom-player-models/version/XcwWaV93) | [5.1.0](https://modrinth.com/mod/female-gender/version/wAzDE891) |
+| 26.4.1 | [0.6.28c](https://modrinth.com/plugin/custom-player-models/version/ad9O6z5s) | [5.1.1](https://modrinth.com/mod/female-gender/version/GnJJsKoy) |
 
 For Minecraft 26.1 and 26.1.1, use Fabric. Female Gender Mod's NeoForge JAR for the 26.x series requires at least Minecraft 26.1.2.
 
 On NeoForge 1.21 and 1.21.1, both versions use the same add-on JAR and Java 21.
 
 ## Tested in-game
+
+Version 0.1.3 was verified on Minecraft 26.4.1 with Fabric Loader 0.20.0 and Fabric API 0.170.1+26.4.1, and NeoForge 26.4.1.7-beta, using CPM 0.6.28c and Female Gender Mod 5.1.1. Integration tests in local worlds checked actual GPU texture dimensions and FGM render-layer UV coordinates for square and rectangular CPM textures (64×64, 128×128, 128×256, 256×128, 64×128 and 128×64), unchanged geometry and non-CPM rendering, jacket and no-jacket paths, and continued gameplay for another 100 ticks. See [the test harness](qa/26.4.1/README.md). Live multiplayer and exported CPM model visuals were not tested in this run.
 
 Version 0.1.2 was tested in local worlds with CPM textures at **128×128**, **128×256**, and **256×128** on these setups:
 

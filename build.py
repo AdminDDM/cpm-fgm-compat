@@ -16,7 +16,7 @@ FABRIC = "https://maven.fabricmc.net/net/fabricmc"
 LIBRARIES = {"org.joml:joml", "org.jspecify:jspecify", "com.google.guava:guava"}
 VERSIONS = {
     "26.1.2": "e8f220e0a86281990a85efb5691d99418186ebfb",
-    "26.4": "3a6156214e8e872d28b5b9e8a0ec6d668db7508c",
+    "26.4.1": "9e644161ef390571bf01f72f722d6a428aedbbfd",
 }
 
 
@@ -92,7 +92,7 @@ def main():
     classes.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=2) as executor:
         old_job = executor.submit(client_classpath, "26.1.2")
-        modern_job = executor.submit(client_classpath, "26.4")
+        modern_job = executor.submit(client_classpath, "26.4.1")
         modern = modern_job.result()
         old = old_job.result()
     compile_java(ROOT / "src/mc26_4/java", classes, modern)
@@ -113,7 +113,7 @@ def main():
         info.external_attr = 0o100644 << 16
         archive.writestr(info, data)
 
-    for loader, versions in (("fabric", "26.1-26.4"), ("neoforge", "26.1.2-26.4")):
+    for loader, versions in (("fabric", "26.1-26.4.1"), ("neoforge", "26.1.2-26.4.1")):
         jar = output / f'cpm-female-gender-mod-compat-{metadata["version"]}-mc{versions}-{loader}.jar'
         with ZipFile(jar, "w") as archive:
             put(archive, "META-INF/MANIFEST.MF", b"Manifest-Version: 1.0\r\n\r\n")
